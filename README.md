@@ -11,6 +11,8 @@ This repository contains only the programs. Workbooks are read on your computer 
 3. Your browser opens the app at http://127.0.0.1:4317. If that port is busy, the app picks the next free port.
 4. Close the console window when you are finished. That stops the app.
 
+The one-workbook program is [unified_excel_exe.exe](unified_excel_exe.exe). It reads the HTC, Cellular Protocol, and 2G Frequencies sheets from a single Excel file, and it applies every HTC row to every recording in that file. Run it the same way. The program above is unchanged.
+
 ## Mac
 
 Apple silicon MacBooks (M1 or newer) use [sigmf-meta-builder-mac](sigmf-meta-builder-mac). Older Intel MacBooks use [sigmf-meta-builder-mac-intel](sigmf-meta-builder-mac-intel). To see which one you have, open Apple menu → About This Mac. Chip says Apple M1, M2, M3, or M4 for the first file, and Intel for the second.
