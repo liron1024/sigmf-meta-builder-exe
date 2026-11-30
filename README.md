@@ -11,7 +11,7 @@ This repository contains only the programs. Workbooks are read on your computer 
 3. Your browser opens the app at http://127.0.0.1:4317. If that port is busy, the app picks the next free port.
 4. Close the console window when you are finished. That stops the app.
 
-The one-workbook program is [unified_excel_exe.exe](unified_excel_exe.exe). It reads the HTC, Cellular Protocol, and 2G Frequencies sheets from a single Excel file, and it applies every HTC row to every recording in that file. Run it the same way. The program above is unchanged.
+The one-workbook program is [unified_excel_exe.exe](unified_excel_exe.exe). It reads the HTC, Cellular Protocol, and 2G Frequencies sheets from a single Excel file, and it applies every HTC row to every recording in that file. WAV files are found in the chosen folder and in any folder inside it. Run it the same way. The program above is unchanged.
 
 ## Mac
 
