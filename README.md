@@ -34,12 +34,12 @@ macOS may say the file is from an unidentified developer. The `xattr` command ab
 
 ## Use
 
-1. Load the **BTS Hunter** workbook (one row per detected cell).
-2. Load the **Cellular protocol** workbook (one row per IQ recording).
-3. Leave the IQ datatype on `ci16_be` unless the recordings use another format.
-4. In **Recording dates**, tick the days to include, or switch to **Range**.
-5. Turn on **Hide empty files** to drop recordings that matched no cells.
-6. Download one `.sigmf-meta` file from a row, or download every included file as `sigmf-meta.zip`.
-7. Turn on **Add 2G annotations** and click **Detect 2G** to add GSM annotations beside the HTC ones. Choose the 2G frequency workbook and the WAV folder when asked.
+1. Load the **BTS Hunter** workbook, the **Cellular protocol** workbook, and the **2G frequencies** workbook.
+2. Set the **WAV folder**. The file names match the IQ Recording column. Browse opens a folder window, or paste the path.
+3. Dates start from the days in the HTC file. Change them when you need a different set.
+4. Click **Create SigMF files**. The app writes one `.sigmf-meta` for each WAV recording: HTC annotations, 2G annotations, then edges fitted to the measured signal. A progress bar shows the recording it is on.
+5. Download one file, or download the WAV recordings’ files as `sigmf-meta.zip`.
+
+**Options** holds the IQ datatype (`ci16_be` unless the recordings use another format), and switches for 2G annotations and edge fitting. **All recordings** shows every cellular row, the date filter, empty files, and the annotation detail.
 
 A cell is written into a recording when one of its sightings is on that recording's day and its band overlaps the recording. Output names follow the IQ file name: `iq_…_0001.wav` becomes `iq_…_0001.sigmf-meta`.
