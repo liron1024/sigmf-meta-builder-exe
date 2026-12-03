@@ -15,7 +15,7 @@ Both programs find WAV files in the chosen folder and in any folder inside it, a
 
 ## Mac
 
-These Mac programs are the earlier several-files build. Apple silicon MacBooks (M1 or newer) use [sigmf-meta-builder-mac](sigmf-meta-builder-mac). Older Intel MacBooks use [sigmf-meta-builder-mac-intel](sigmf-meta-builder-mac-intel). To see which one you have, open Apple menu → About This Mac. Chip says Apple M1, M2, M3, or M4 for the first file, and Intel for the second.
+These programs take the same three workbooks as `sigmf-meta-builder.exe`, and they fit annotation edges to the measured carrier. Apple silicon MacBooks (M1 or newer) use [sigmf-meta-builder-mac](sigmf-meta-builder-mac). Older Intel MacBooks use [sigmf-meta-builder-mac-intel](sigmf-meta-builder-mac-intel). To see which one you have, open Apple menu → About This Mac. Chip says Apple M1, M2, M3, or M4 for the first file, and Intel for the second.
 
 1. Download the file that matches the Mac.
 2. Open Terminal, go to the download folder, and allow it to run:
