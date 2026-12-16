@@ -6,7 +6,7 @@ This repository contains only the programs. Workbooks are read on your computer 
 
 ## Windows
 
-[unified_excel_exe.exe](unified_excel_exe.exe) reads the HTC, Cellular Protocol, and 2G Frequencies sheets from one workbook, and it applies every HTC row to every recording in that file. Double-click it. Windows may ask you to keep the file because it was downloaded from the internet. Your browser opens the app at http://127.0.0.1:4317. If that port is busy, the app picks the next free port. Close the console window when you are finished.
+[sigmf-meta-builder-windows.exe](sigmf-meta-builder-windows.exe) reads the HTC, Cellular Protocol, and 2G Frequencies sheets from one workbook, and it applies every HTC row to every recording in that file. Double-click it. Windows may ask you to keep the file because it was downloaded from the internet. Your browser opens the app at http://127.0.0.1:4317. If that port is busy, the app picks the next free port. Close the console window when you are finished.
 
 It reads `.wav` and `.sigmf-data` files in the chosen folder and in folders inside it. A new recording is written as little-endian `ci16_le`. An existing little-endian `.sigmf-data` file is kept; a big-endian file is converted in place. The sample center is stored in the meta file, and annotation edges are absolute frequencies around their original centers. A 2G detection needs energy at least 180 kHz wide. A channel beside another 2G is still detected.
 
